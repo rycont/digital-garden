@@ -15,6 +15,18 @@ date: 2023-07-30T13:27:38.561Z
 
 ---
 
+## Opensource
+
+**달빛약속**: [rycont/dalbit-yaksok](https://github.com/rycont/dalbit-yaksok), \
+한글 프로그래밍 언어를 기반으로 하여, '마찰 없는 코딩 학습'을 향한 방향성을 탐구하고 있습니다. TypeScript로 개발되었고 브라우저 내 실행을 타깃으로 합니다.\
+[-> 자세히 보기](https://hackers.pub/@rycont/01a231b4-e1b3-76ea-a85a-e4a65f93a7c6/)
+
+**비 내리는 호남선**: [rycont/binary-honam](https://github.com/rycont/binary-honam)\
+어쩌다보니 학문적 추구미를 내려놓고, 기술적으로도 혹은 그냥 보기에도 웃긴 사이트를 만들게 되었습니다.\
+[-> 자세히 보기](https://garden.postica.app/binary-honam)
+
+---
+
 ## Experience
 
 **호랑에듀** 2025.09 \~ 2026.08\
@@ -115,16 +127,6 @@ FE Dev / UI Designer / Founder / Team Leader\
     - 학교 생활의 질을 저하하는 요인을 인지하고, 이를 소프트웨어로 해결할 수 있다고 생각하여 프로젝트를 시작함.
     - 문제 이해를 중심으로 서비스의 구조를 설계하고 현재 상황을 해결할 수 있도록 노력함
     - 문제 해결에 도움이 되는 외부 인사와의 커뮤니케이션을 주도적으로 수행함
-
-## Opensource
-
-**달빛약속**: [rycont/dalbit-yaksok](https://github.com/rycont/dalbit-yaksok), \
-한글 프로그래밍 언어를 기반으로 하여, '마찰 없는 코딩 학습'을 향한 방향성을 탐구하고 있습니다. TypeScript로 개발되었고 브라우저 내 실행을 타깃으로 합니다.\
-[-> 자세히 보기](https://hackers.pub/@rycont/01a231b4-e1b3-76ea-a85a-e4a65f93a7c6/)
-
-**비 내리는 호남선**: [rycont/binary-honam](https://github.com/rycont/binary-honam)\
-어쩌다보니 학문적 추구미를 내려놓고, 기술적으로도 혹은 그냥 보기에도 웃긴 사이트를 만들게 되었습니다.\
-[-> 자세히 보기](https://garden.postica.app/binary-honam)
 
 ## Research
 
