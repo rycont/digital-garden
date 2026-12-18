@@ -10,9 +10,7 @@ date: 2023-07-30T13:27:38.561Z
 ## Interests
 
 - Tech: **Programming Language**, **DevOps**, FE, UI Design, and NLP beginner🚶
-
 - Domain: **Payment**, Sandbox
-
 - Trivial: 철도, 음합엔
 
 ---
@@ -37,6 +35,8 @@ date: 2023-07-30T13:27:38.561Z
 
 한글 프로그래밍 언어를 기반으로 하여, '마찰 없는 코딩 학습'을 향한 방향성을 탐구하고 있습니다. TypeScript로 개발되었고 브라우저 내 실행을 타깃으로 합니다.\
 [-> 자세히 보기](https://hackers.pub/@rycont/01a231b4-e1b3-76ea-a85a-e4a65f93a7c6/)
+
+---
 
 **비 내리는 호남선**: [rycont/binary-honam](https://github.com/rycont/binary-honam)
 
@@ -148,6 +148,8 @@ FE Dev / UI Designer / Founder / Team Leader\
     - 문제 이해를 중심으로 서비스의 구조를 설계하고 현재 상황을 해결할 수 있도록 노력함
     - 문제 해결에 도움이 되는 외부 인사와의 커뮤니케이션을 주도적으로 수행함
 
+---
+
 ## Research
 
 **[[DaramGPT]]: [[Knowledge Distillation]]으로 가벼운 [[GPT]] 만들기**
@@ -158,6 +160,8 @@ FE Dev / UI Designer / Founder / Team Leader\
 
 2022\.09 / 개인연구
 
+---
+
 **[[Icyfist]]: In-context Few Shot Text Style Transfer Architecture with Combined [[LLM]]s**
 
 [[Icyfist|Link]]
@@ -165,6 +169,8 @@ FE Dev / UI Designer / Founder / Team Leader\
 > [[언어모델]]에서 몇 개의 문체 예시만으로 대상 문장에 문체를 전이하는 모델 구조를 제안합니다. Non parallel few shot으로 In-context Inference가 가능하기 때문에, 개개인의 문체를 모사하는 개인화된 온디바이스 자동응답기를 개발하거나, 혹은 페르소나 대화에서 문체를 유지하는데 사용할 수 있습니다. 모델 구현에는 사전학습된 한국어 [[BART]]와 GPT를 사용하였습니다.
 
 2022\.09 / 개인연구
+
+---
 
 **[[kobart-question-generation|Keyword-based Question Generation with BART]]**
 
