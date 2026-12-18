@@ -13,15 +13,35 @@ date: 2023-07-30T13:27:38.561Z
 
 - Domain: **Payment**, Sandbox
 
+- Trivial: 철도, 음합엔
+
 ---
 
 ## Opensource
 
-**달빛약속**: [rycont/dalbit-yaksok](https://github.com/rycont/dalbit-yaksok), \
+**달빛약속**: [rycont/dalbit-yaksok](https://github.com/rycont/dalbit-yaksok)
+
+```
+약속, 예매하기(차종, 좌석?)
+    만약 좌석 == 비어있음 이면
+        차종 + " / 좌석 없음" 보여주기
+    아니면
+        차종 + " / " + 좌석 보여주기
+
+예매하기("KTX")
+
+예매하기
+    좌석: "1A"
+    차종: "새마을"
+```
+
 한글 프로그래밍 언어를 기반으로 하여, '마찰 없는 코딩 학습'을 향한 방향성을 탐구하고 있습니다. TypeScript로 개발되었고 브라우저 내 실행을 타깃으로 합니다.\
 [-> 자세히 보기](https://hackers.pub/@rycont/01a231b4-e1b3-76ea-a85a-e4a65f93a7c6/)
 
-**비 내리는 호남선**: [rycont/binary-honam](https://github.com/rycont/binary-honam)\
+**비 내리는 호남선**: [rycont/binary-honam](https://github.com/rycont/binary-honam)
+
+![비 내리는 호남선 서비스 스크린샷](/images/binary-honam.postica.app.png)
+
 어쩌다보니 학문적 추구미를 내려놓고, 기술적으로도 혹은 그냥 보기에도 웃긴 사이트를 만들게 되었습니다.\
 [-> 자세히 보기](https://garden.postica.app/binary-honam)
 
@@ -44,7 +64,7 @@ Manager / Programming Language Engineer\
         - 여러 모달리티를 오고 가며 작업할 수 있도록 생성형 미디어, 업로드 에셋, 바이브코딩 소스 등을 한 공간에서 관리할 수 있는 구조를 설계해 운영함
     - 기존 아키텍처의 결함(배포 실패로 인한 서비스 중단 등)을 원천적으로 해결하기 위해, 다운타임 1분 내에 API 서빙 체계를 새 아키텍처로 전환 성공, 이후 배포 실패로 인한 서비스 중단이 다시 나타나지 않음.
 - **현장 경험**
-    - 현장(특강, 행사, 대회 등)에 출장하여, 실제 학습자가 제품을 사용하는 모습을 관찰하고 코드와 학교의 좁히려 노력함
+    - 현장(특강, 행사, 대회 등)에 출장하여, 실제 학습자가 제품을 사용하는 모습을 관찰하고 코드와 학교의 거리를 좁히려 노력함
     - 대회 운영진, 교육 세션 보조강사로 참여함. 아이들이 서비스를 활용해 소프트웨어의 원리, AI와 함께 창작하는 방법을 이해하도록 보조함.
 
 ---
