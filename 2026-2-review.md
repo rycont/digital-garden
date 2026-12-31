@@ -125,7 +125,7 @@ AI/SW 융합[[대학]] [[지원사업]]으로 만들어진 조교 [[자리]]였�
 
 ## 내게 인상 깊었던 음악
 
-### 예술 부문: **WeCantStop:)** by 한희
+### 예술 부문: WeCantStop:) by 한희
 
 [지금 듣기](https://www.youtube.com/watch?v=Wmxw1sLL0XE)
 
@@ -137,7 +137,7 @@ AI/SW 융합[[대학]] [[지원사업]]으로 만들어진 조교 [[자리]]였�
 
 근데 사실 내가 [[하이퍼팝]] [[빠돌이]]라서 그런걸 수도 있어요.
 
-### 아이돌 부문: **MAMIHLAPINATAPAI** by ILLIT
+### 아이돌 부문: MAMIHLAPINATAPAI by ILLIT
 
 [지금 듣기](https://www.youtube.com/playlist?list=OLAK5uy_mXS7hoxvhbyEE7Z2fNuqEB6lmcZCPQdTE)
 
@@ -151,7 +151,7 @@ AI/SW 융합[[대학]] [[지원사업]]으로 만들어진 조교 [[자리]]였�
 
 [[순두부]]로 끓인 하이퍼팝 향이 나요
 
-### 인상깊었상: **로켓방정식의 저주** - 윤하
+### 인상깊었상: 로켓방정식의 저주 - 윤하
 
 [지금 듣기](https://www.youtube.com/watch?v=Ox_wfL_JJy0)
 
